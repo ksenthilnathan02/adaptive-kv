@@ -1,0 +1,9 @@
+services:
+  adaptive-kv-lab:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../reports:/app/reports
